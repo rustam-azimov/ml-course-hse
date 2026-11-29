@@ -39,6 +39,12 @@
 - [Открыть практику 10 в Google Colab](https://colab.research.google.com/github/rustam-azimov/ml-course-hse/blob/main/practice/practice10_mlp_training.ipynb) · [блокнот с графиками](practice/practice10_mlp_training.ipynb).
 - [ДЗ 5. Глубина и ширина нейросети](tasks/hw5_neural_network.md).
 
+## Занятие 11. Компьютерное зрение
+
+- [Лекция 11 в PPTX](lectures/lecture11.pptx) — свёрточные сети, перенос обучения, детекция и сегментация.
+- [Открыть практику 11 в Google Colab](https://colab.research.google.com/github/rustam-azimov/ml-course-hse/blob/main/practice/practice11_computer_vision.ipynb) · [блокнот в репозитории](practice/practice11_computer_vision.ipynb).
+- [ДЗ 6. Компьютерное зрение](tasks/hw6_computer_vision.md).
+
 ## Правила курса
 
 Домашние задания и пороги оценивания считаются **отдельно для каждой из двух
