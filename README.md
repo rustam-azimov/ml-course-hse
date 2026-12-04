@@ -45,6 +45,13 @@
 - [Открыть практику 11 в Google Colab](https://colab.research.google.com/github/rustam-azimov/ml-course-hse/blob/main/practice/practice11_computer_vision.ipynb) · [блокнот в репозитории](practice/practice11_computer_vision.ipynb).
 - [ДЗ 6. Компьютерное зрение](tasks/hw6_computer_vision.md).
 
+## Занятие 12. Машинное обучение для текста
+
+- [Лекция 12 в PPTX](lectures/lecture12.pptx) — задачи NLP, внимание, трансформер и большие языковые модели.
+- [Открыть практику 12 в Google Colab](https://colab.research.google.com/github/rustam-azimov/ml-course-hse/blob/main/practice/practice12_mini_gpt.ipynb) · [блокнот в репозитории](practice/practice12_mini_gpt.ipynb).
+
+На практике смотрим карты внимания, обучаем Mini-GPT на готовых слоях PyTorch и сравниваем ответы открытой Qwen при двух температурах. Для запуска нужен интернет. Ключ API не требуется.
+
 ## Правила курса
 
 Домашние задания и пороги оценивания считаются **отдельно для каждой из двух
