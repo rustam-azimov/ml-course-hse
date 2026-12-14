@@ -56,6 +56,7 @@
 
 - [Лекция 13 в PPTX](lectures/lecture13_llm_adaptation.pptx) — LoRA, поиск по документам и варианты RAG.
 - [Открыть практику 13 в Google Colab](https://colab.research.google.com/github/rustam-azimov/ml-course-hse/blob/main/practice/practice13_rag.ipynb) · [блокнот в репозитории](practice/practice13_rag.ipynb).
+- [ДЗ 7. RAG-помощник по новым документам](tasks/hw7_rag.md) — сдача до начала экзамена вашей группы.
 
 На практике делим правила библиотеки на фрагменты и сравниваем ответы Qwen с контекстом и без него. Проверяем, подтверждает ли источник ответ.
 
